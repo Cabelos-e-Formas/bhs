@@ -1,6 +1,6 @@
 ---
 import { Image } from "astro:assets";
-import heroPhoto from "../../assets/hero-balayage.jpg";
+import heroPhoto from "../../assets/originals/mirela3.jpg";
 import Logo from "../ui/Logo.astro";
 import Button from "../ui/Button.astro";
 import { getLangFromUrl, useTranslations, localePath } from "../../i18n/utils";
@@ -33,7 +33,7 @@ const specialties = (t("hero.subline") ?? "").split("·").map((s: string) => s.t
           sizes="(min-width: 1024px) 27vw, 100vw"
           loading="eager"
           fetchpriority="high"
-          class="w-full h-full object-cover object-[50%_30%]"
+          class="w-full h-full object-cover object-[50%_0%]"
         />
       </div>
       <!-- Darkens the band where the italic line crosses, for contrast -->
