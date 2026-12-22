@@ -20,7 +20,7 @@ const t = useTranslations(lang);
   <div class="relative max-w-3xl mx-auto flex flex-col items-center text-center gap-10" data-reveal>
     <p class="font-serif italic text-beige-500 leading-snug text-[clamp(1.75rem,3.2vw,2.75rem)]">{quote}</p>
     <div class="flex flex-wrap justify-center items-center gap-x-8 gap-y-4">
-      <Button href={localePath(lang, "/appointment")} variant="light">{t("hero.cta")}</Button>
+      <Button href={localePath(lang, "/book")} variant="light">{t("hero.cta")}</Button>
       <a href={contact.tel} class="text-beige-500/80 hover:text-beige-500 font-serif italic text-2xl transition-colors">{contact.phone}</a>
     </div>
   </div>

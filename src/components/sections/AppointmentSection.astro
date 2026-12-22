@@ -64,9 +64,11 @@ const labelClass = "font-sans text-xs uppercase tracking-[0.28em] text-beige-700
         {contact.phone}
       </a>
 
-      <div class="rise flex items-center gap-1.5 mb-10" style="--d: 380ms">
-        <Icon name="material-symbols-light:schedule" class="w-3.5 h-3.5 text-beige-700 flex-shrink-0" aria-hidden="true" />
-        <span class="font-sans text-xs uppercase tracking-wider text-beige-700">{t("appointment.phone.hours")}</span>
+      <div class="rise flex items-start gap-2 mb-8" style="--d: 380ms">
+        <Icon name="material-symbols-light:schedule" class="w-4 h-4 mt-0.5 text-beige-700 flex-shrink-0" aria-hidden="true" />
+        <ul class="font-sans text-sm leading-snug space-y-2 text-accent-dark">
+          {t("appointment.phone.hours").split("; ").map((hours) => <li>{hours}</li>)}
+        </ul>
       </div>
 
       <div class="rise flex flex-wrap gap-3" style="--d: 440ms">

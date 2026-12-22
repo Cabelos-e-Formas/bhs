@@ -52,7 +52,7 @@ const city = (t("units.usa.city") as string).replace(/,\s*$/, "");
         </div>
         <div class="bg-beige-500 px-10 max-sm:px-6 py-8 flex flex-col gap-2">
           <dt class={labelClass}>{t("visit.hours")}</dt>
-          <dd class="text-accent-dark">{t("units.usa.hours")}</dd>
+          <dd class="text-accent-dark text-sm leading-snug"><ul class="space-y-2">{t("units.usa.hours").split("; ").map((hours) => <li>{hours}</li>)}</ul></dd>
         </div>
         <div class="bg-beige-500 px-10 max-sm:px-6 py-8 flex flex-col gap-2">
           <dt class={labelClass}>{t("visit.phone")}</dt>
@@ -61,7 +61,7 @@ const city = (t("units.usa.city") as string).replace(/,\s*$/, "");
       </dl>
 
       <div class="px-10 max-sm:px-6 py-10 flex flex-wrap gap-4 mt-auto">
-        <Button href={localePath(lang, "/appointment")} variant="dark">{t("hero.cta")}</Button>
+        <Button href={localePath(lang, "/book")} variant="dark">{t("hero.cta")}</Button>
         <Button href={contact.maps} variant="dark" target="_blank" rel="noopener noreferrer">{t("visit.directions")}</Button>
       </div>
     </div>

@@ -4,16 +4,16 @@
  */
 
 /** Year Mirela's career started — years of experience are counted from here. */
-export const CAREER_START_YEAR = 1997;
+export const CAREER_START_YEAR = 1999;
 
-/** Years of experience at build time (e.g. 29 in 2026). */
+/** Years of experience at build time (e.g. 27 in 2026). */
 export const yearsOfExperience = new Date().getFullYear() - CAREER_START_YEAR;
 
 /**
  * Last known Google review count. Used when the Places API isn't configured or
  * the request fails, so the build never breaks. Update it now and then.
  */
-export const GOOGLE_REVIEWS_FALLBACK = 429;
+export const GOOGLE_REVIEWS_FALLBACK = 464;
 
 export interface GoogleReviews {
   count: number;
@@ -39,7 +39,7 @@ export function getGoogleReviews(): Promise<GoogleReviews> {
 const env = (name: string): string | undefined => process.env[name] || import.meta.env[name] || undefined;
 
 async function fetchGoogleReviews(): Promise<GoogleReviews> {
-  const fallback: GoogleReviews = { count: GOOGLE_REVIEWS_FALLBACK, source: "fallback" };
+  const fallback: GoogleReviews = { count: GOOGLE_REVIEWS_FALLBACK, rating: 5.0, source: "fallback" };
   const apiKey = env("GOOGLE_PLACES_API_KEY");
   if (!apiKey) return fallback;
 
@@ -72,7 +72,8 @@ async function fetchGoogleReviews(): Promise<GoogleReviews> {
 
     const count = place?.userRatingCount;
     if (!count) throw new Error("no userRatingCount in response");
-    return { count, rating: place?.rating, source: "google" };
+    if (count < GOOGLE_REVIEWS_FALLBACK) return fallback;
+    return { count, rating: place?.rating ?? fallback.rating, source: "google" };
   } catch (err) {
     console.warn(`[google-reviews] using fallback (${GOOGLE_REVIEWS_FALLBACK}):`, err);
     return fallback;

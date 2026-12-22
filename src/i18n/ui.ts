@@ -16,7 +16,7 @@ export const ui: Record<keyof typeof languages, any> = {
     "meta.about.title": "About Mirela de Bem & Our Salon | Brazilian Hair Studio",
     "meta.about.description": "Founded by Mirela de Bem after {years}+ years and four salons in southern Brazil, Brazilian Hair Studio brings Brazilian hair expertise to Fort Myers, FL.",
     "meta.appointment.title": "Book an Appointment in Fort Myers | Brazilian Hair Studio",
-    "meta.appointment.description": "Book at Brazilian Hair Studio, 2950 Winkler Ave, Fort Myers. Call (239) 318-8366 or message us on WhatsApp. Open Monday to Saturday, 9 AM to 7 PM.",
+    "meta.appointment.description": "Book at Brazilian Hair Studio, 2950 Winkler Ave, Fort Myers. Call (239) 318-8366 or message us on WhatsApp. Tuesday–Thursday: 10:00 AM – 6:00 PM; Friday: 9:00 AM – 6:00 PM; Saturday: 9:00 AM – 5:00 PM; Sunday & Monday: Closed.",
     "meta.notfound.title": "Page not found | Brazilian Hair Studio",
     "meta.notfound.description": "This page doesn't exist. Go back to the Brazilian Hair Studio home page or call (239) 318-8366.",
     "a11y.skip": "Skip to content",
@@ -81,6 +81,7 @@ export const ui: Record<keyof typeof languages, any> = {
     // Numbers
     "numbers.years": "years of experience",
     "numbers.reviews": "Google reviews",
+    "numbers.reviewSummary": "{rating} ★ rated — {count}+ Google reviews",
     "numbers.clients": "clients served annually",
     "numbers.bridal": "bridal hairstyles created",
 
@@ -148,7 +149,7 @@ export const ui: Record<keyof typeof languages, any> = {
     "units.usa.desc":
       "Our Fort Myers location proudly serves Southwest Florida with personalized hair transformations, advanced color services, Brazilian smoothing treatments and luxury beauty experiences.",
     "units.usa.address": "2950 Winkler Ave, Unit 301 · Fort Myers, FL 33916",
-    "units.usa.hours": "Mon – Sat · 9AM – 7PM",
+    "units.usa.hours": "Tuesday–Thursday: 10:00 AM – 6:00 PM; Friday: 9:00 AM – 6:00 PM; Saturday: 9:00 AM – 5:00 PM; Sunday & Monday: Closed",
     "units.usa.photoAlt": "Inside the salon, a stylist working with a client",
     "units.brazil.label": "Our Brazilian heritage",
     "units.brazil.city": "Criciúma,",
@@ -178,14 +179,14 @@ export const ui: Record<keyof typeof languages, any> = {
     "appointment.heading": "Book a hair appointment in Fort Myers, FL",
     "appointment.subtitle": "No forms, no waiting — just a call away.",
     "appointment.invite": "Ready to transform?",
-    "appointment.invite.body": "Our team is here to give you an unforgettable experience. Reach out by phone and we'll take care of everything.",
+    "appointment.invite.body": "Our team is here to give you an unforgettable experience. Call or message us on WhatsApp and we'll take care of everything.",
     "appointment.phone.label": "Call us",
-    "appointment.phone.hours": "Mon – Sat · 9 AM – 7 PM",
+    "appointment.phone.hours": "Tuesday–Thursday: 10:00 AM – 6:00 PM; Friday: 9:00 AM – 6:00 PM; Saturday: 9:00 AM – 5:00 PM; Sunday & Monday: Closed",
     "appointment.phone.cta": "Call to Book",
     "appointment.location.label": "Find us",
     "appointment.location.city": "Fort Myers, Florida",
     "appointment.location.country": "United States",
-    "appointment.location.note": "2950 Winkler Ave, Unit 301 · FL 33916",
+    "appointment.location.note": "2950 Winkler Ave, Unit 301, Fort Myers, FL 33916",
 
     // Footer
     "footer.tagline":
@@ -194,7 +195,7 @@ export const ui: Record<keyof typeof languages, any> = {
     "footer.contact.title": "Contact",
     "footer.contact.address": "2950 Winkler Ave, Unit 301 · Fort Myers, FL 33916",
     "footer.contact.book": "Book Appointment",
-    "footer.est": "Fort Myers, FL · Est. {years}+ years",
+    "footer.est": "Fort Myers, FL · {years}+ years of experience",
     "footer.rights": "All rights reserved.",
   },
 
@@ -207,7 +208,7 @@ export const ui: Record<keyof typeof languages, any> = {
     "meta.about.title": "Sobre Mirela de Bem e o Salão | Brazilian Hair Studio",
     "meta.about.description": "Fundado por Mirela de Bem após {years}+ anos e quatro salões no Sul do Brasil, o Brazilian Hair Studio leva a técnica brasileira a Fort Myers, Flórida.",
     "meta.appointment.title": "Agende seu Horário em Fort Myers | Brazilian Hair Studio",
-    "meta.appointment.description": "Agende no Brazilian Hair Studio, 2950 Winkler Ave, Fort Myers. Ligue (239) 318-8366 ou fale pelo WhatsApp. Aberto de segunda a sábado, das 9h às 19h.",
+    "meta.appointment.description": "Agende no Brazilian Hair Studio, 2950 Winkler Ave, Fort Myers. Ligue (239) 318-8366 ou fale pelo WhatsApp. Terça a quinta: 10h–18h; Sexta: 9h–18h; Sábado: 9h–17h; Domingo e segunda: fechado.",
     "meta.notfound.title": "Página não encontrada | Brazilian Hair Studio",
     "meta.notfound.description": "Esta página não existe. Volte para o início do Brazilian Hair Studio ou ligue (239) 318-8366.",
     "a11y.skip": "Pular para o conteúdo",
@@ -272,6 +273,7 @@ export const ui: Record<keyof typeof languages, any> = {
     // Numbers
     "numbers.years": "anos de experiência",
     "numbers.reviews": "avaliações no Google",
+    "numbers.reviewSummary": "Nota {rating} ★ — {count}+ avaliações no Google",
     "numbers.clients": "clientes atendidos por ano",
     "numbers.bridal": "produções de noivas",
 
@@ -339,7 +341,7 @@ export const ui: Record<keyof typeof languages, any> = {
     "units.usa.desc":
       "Nossa unidade em Fort Myers atende o Sudoeste da Flórida com transformações capilares personalizadas, serviços avançados de coloração, alisamentos brasileiros e experiências premium de beleza.",
     "units.usa.address": "2950 Winkler Ave, Unit 301 · Fort Myers, FL 33916",
-    "units.usa.hours": "Seg – Sáb · 9h – 19h",
+    "units.usa.hours": "Terça a quinta: 10h–18h; Sexta: 9h–18h; Sábado: 9h–17h; Domingo e segunda: fechado",
     "units.usa.photoAlt": "Interior do salão, com uma profissional atendendo uma cliente",
     "units.brazil.label": "Nossa herança brasileira",
     "units.brazil.city": "Criciúma,",
@@ -369,14 +371,14 @@ export const ui: Record<keyof typeof languages, any> = {
     "appointment.heading": "Agende seu horário em Fort Myers, FL",
     "appointment.subtitle": "Sem formulários, sem espera — só uma ligação.",
     "appointment.invite": "Pronta para se transformar?",
-    "appointment.invite.body": "Nossa equipe está aqui para proporcionar uma experiência inesquecível. Entre em contato por telefone e cuidamos de tudo.",
+    "appointment.invite.body": "Nossa equipe está aqui para proporcionar uma experiência inesquecível. Ligue ou fale pelo WhatsApp e cuidamos de tudo.",
     "appointment.phone.label": "Ligue para nós",
-    "appointment.phone.hours": "Seg – Sáb · 9h – 19h",
+    "appointment.phone.hours": "Terça a quinta: 10h–18h; Sexta: 9h–18h; Sábado: 9h–17h; Domingo e segunda: fechado",
     "appointment.phone.cta": "Ligar para agendar",
     "appointment.location.label": "Nos encontre",
     "appointment.location.city": "Fort Myers, Flórida",
     "appointment.location.country": "Estados Unidos",
-    "appointment.location.note": "2950 Winkler Ave, Unit 301 · FL 33916",
+    "appointment.location.note": "2950 Winkler Ave, Unit 301, Fort Myers, FL 33916",
 
     // Footer
     "footer.tagline":
@@ -385,7 +387,7 @@ export const ui: Record<keyof typeof languages, any> = {
     "footer.contact.title": "Contato",
     "footer.contact.address": "2950 Winkler Ave, Unit 301 · Fort Myers, FL 33916",
     "footer.contact.book": "Agendar Horário",
-    "footer.est": "Fort Myers, FL · Est. há {years}+ anos",
+    "footer.est": "Fort Myers, FL · {years}+ anos de experiência",
     "footer.rights": "Todos os direitos reservados.",
   },
 
@@ -398,7 +400,7 @@ export const ui: Record<keyof typeof languages, any> = {
     "meta.about.title": "Sobre Mirela de Bem y el Salón | Brazilian Hair Studio",
     "meta.about.description": "Fundado por Mirela de Bem tras {years}+ años y cuatro salones en el sur de Brasil, Brazilian Hair Studio lleva la técnica brasileña a Fort Myers, Florida.",
     "meta.appointment.title": "Reserva tu Cita en Fort Myers | Brazilian Hair Studio",
-    "meta.appointment.description": "Reserva en Brazilian Hair Studio, 2950 Winkler Ave, Fort Myers. Llama al (239) 318-8366 o escríbenos por WhatsApp. Abierto de lunes a sábado, de 9 a 19 h.",
+    "meta.appointment.description": "Reserva en Brazilian Hair Studio, 2950 Winkler Ave, Fort Myers. Llama al (239) 318-8366 o escríbenos por WhatsApp. Martes a jueves: 10:00–18:00; Viernes: 9:00–18:00; Sábado: 9:00–17:00; Domingo y lunes: cerrado.",
     "meta.notfound.title": "Página no encontrada | Brazilian Hair Studio",
     "meta.notfound.description": "Esta página no existe. Vuelve al inicio de Brazilian Hair Studio o llama al (239) 318-8366.",
     "a11y.skip": "Saltar al contenido",
@@ -463,6 +465,7 @@ export const ui: Record<keyof typeof languages, any> = {
     // Numbers
     "numbers.years": "años de experiencia",
     "numbers.reviews": "reseñas en Google",
+    "numbers.reviewSummary": "Nota {rating} ★ — {count}+ reseñas en Google",
     "numbers.clients": "clientes atendidos por año",
     "numbers.bridal": "producciones de novias",
 
@@ -530,7 +533,7 @@ export const ui: Record<keyof typeof languages, any> = {
     "units.usa.desc":
       "Nuestra unidad en Fort Myers atiende al suroeste de Florida con transformaciones capilares personalizadas, servicios avanzados de coloración, alisados brasileños y experiencias premium de belleza.",
     "units.usa.address": "2950 Winkler Ave, Unit 301 · Fort Myers, FL 33916",
-    "units.usa.hours": "Lun – Sáb · 9AM – 7PM",
+    "units.usa.hours": "Martes a jueves: 10:00–18:00; Viernes: 9:00–18:00; Sábado: 9:00–17:00; Domingo y lunes: cerrado",
     "units.usa.photoAlt": "Interior del salón, con una estilista atendiendo a una clienta",
     "units.brazil.label": "Nuestra herencia brasileña",
     "units.brazil.city": "Criciúma,",
@@ -560,14 +563,14 @@ export const ui: Record<keyof typeof languages, any> = {
     "appointment.heading": "Reserva tu cita en Fort Myers, FL",
     "appointment.subtitle": "Sin formularios, sin esperas — a solo una llamada.",
     "appointment.invite": "¿Lista para transformarte?",
-    "appointment.invite.body": "Nuestro equipo está aquí para brindarte una experiencia inolvidable. Llámanos y nos encargamos de todo.",
+    "appointment.invite.body": "Nuestro equipo está aquí para brindarte una experiencia inolvidable. Llámanos o escríbenos por WhatsApp y nos encargamos de todo.",
     "appointment.phone.label": "Llámenos",
-    "appointment.phone.hours": "Lun – Sáb · 9 am – 7 pm",
+    "appointment.phone.hours": "Martes a jueves: 10:00–18:00; Viernes: 9:00–18:00; Sábado: 9:00–17:00; Domingo y lunes: cerrado",
     "appointment.phone.cta": "Llamar para reservar",
     "appointment.location.label": "Encuéntrenos",
     "appointment.location.city": "Fort Myers, Florida",
     "appointment.location.country": "Estados Unidos",
-    "appointment.location.note": "2950 Winkler Ave, Unit 301 · FL 33916",
+    "appointment.location.note": "2950 Winkler Ave, Unit 301, Fort Myers, FL 33916",
 
     // Footer
     "footer.tagline":
@@ -576,7 +579,7 @@ export const ui: Record<keyof typeof languages, any> = {
     "footer.contact.title": "Contacto",
     "footer.contact.address": "2950 Winkler Ave, Unit 301 · Fort Myers, FL 33916",
     "footer.contact.book": "Reservar Cita",
-    "footer.est": "Fort Myers, FL · Est. hace {years}+ años",
+    "footer.est": "Fort Myers, FL · {years}+ años de experiencia",
     "footer.rights": "Todos los derechos reservados.",
   },
 } as const;

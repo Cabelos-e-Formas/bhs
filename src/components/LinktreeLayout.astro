@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import Logo from "./ui/Logo.astro";
 import { getLangFromUrl, localized, langTags, langs, localePath } from "../i18n/utils";
+import { contact } from "../data/contact";
 import { languages } from "../i18n/ui";
 import "../styles/global.css";
 
@@ -143,7 +144,7 @@ const locales = langs.map((code) => ({ code, label: languages[code], href: local
             return (
               <li>
                 <a
-                  href={entry.url}
+                  href={entry.id === "book-appointment" ? localePath(lang, "/book") : entry.id === "whatsapp" ? contact.whatsapp : entry.url}
                   target={entry.url.startsWith("tel:") ? "_self" : "_blank"}
                   rel={entry.url.startsWith("tel:") ? undefined : "noopener noreferrer"}
                   class="ltree-item ltree-link group flex items-center gap-4 px-5 transition-colors duration-300 w-full text-accent-dark"

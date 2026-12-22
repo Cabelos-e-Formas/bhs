@@ -26,7 +26,7 @@ export default defineConfig({
     }),
     sitemap({
       // Link-in-bio pages are noindex and stay out of the sitemap
-      filter: (page) => !page.includes('/linktree'),
+      filter: (page) => !page.includes('/linktree') && !page.endsWith('/appointment'),
       i18n: {
         defaultLocale: 'en',
         locales: { en: 'en', pt: 'pt-BR', es: 'es' },

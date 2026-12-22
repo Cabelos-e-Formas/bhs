@@ -1,7 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import type { ImageMetadata } from "astro";
-import highlights from "../../assets/originals/blonde-waves.jpg";
+import highlights from "../../assets/originals/blonde-highlights.jpg";
 import smoothing from "../../assets/originals/alisamento.jpg";
 import color from "../../assets/originals/coloracao.jpg";
 import cuts from "../../assets/originals/corte.jpg";
@@ -54,7 +54,7 @@ const jumps = [
       <h1 class="font-serif italic leading-[1.02] text-[clamp(2.8rem,5.8vw,6rem)]">{t("servicespage.heading")}</h1>
       <p class="max-w-xl mt-4 text-beige-500/85 text-base leading-relaxed">{t("servicespage.subtitle")}</p>
     </div>
-    <Button href={localePath(lang, "/appointment")} variant="light" size="sm">{t("hero.cta")}</Button>
+    <Button href={localePath(lang, "/book")} variant="light" size="sm">{t("hero.cta")}</Button>
   </div>
 </section>
 
@@ -72,7 +72,7 @@ const jumps = [
     {groups.map((group, index) => (
       <section id={group.id} class="catalog-group scroll-mt-28" aria-labelledby={`${group.id}-title`}>
         <div class="catalog-image">
-          <Image src={group.photo} alt="" widths={[320, 475]} sizes="(min-width: 1200px) 30vw, (min-width: 700px) 46vw, 92vw" loading={index < 3 ? "eager" : "lazy"} class="w-full h-full object-cover" style={group.imagePosition ? `object-position: ${group.imagePosition}` : undefined} />
+          <Image src={group.photo} alt={group.title} widths={[320, 475]} sizes="(min-width: 1200px) 30vw, (min-width: 700px) 46vw, 92vw" loading={index < 3 ? "eager" : "lazy"} class="absolute inset-0 block w-full h-full object-cover" style={group.imagePosition ? `object-position: ${group.imagePosition}` : undefined} />
         </div>
         <div class="catalog-content">
           <h2 id={`${group.id}-title`} class="catalog-title font-serif italic text-accent-dark">{group.title}</h2>
@@ -110,6 +110,7 @@ const jumps = [
     min-width: 0;
   }
   .catalog-image {
+    position: relative;
     aspect-ratio: 4 / 3;
     overflow: hidden;
     border-bottom: 1px solid #0e3b31;

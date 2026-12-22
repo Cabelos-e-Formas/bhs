@@ -2,7 +2,7 @@
 export const contact = {
   phone: "(239) 318-8366",
   tel: "tel:+12393188366",
-  whatsapp: "https://api.whatsapp.com/send?phone=12393188366",
+  whatsapp: "https://wa.me/12393188366?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Brazilian%20Hair%20Studio.",
   street: "2950 Winkler Ave, Unit 301",
   city: "Fort Myers, FL 33916",
   maps: "https://www.google.com/maps/search/?api=1&query=Brazilian+Hair+Studio+2950+Winkler+Ave+Unit+301+Fort+Myers+FL+33916",
