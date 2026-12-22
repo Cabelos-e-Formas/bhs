@@ -30,8 +30,8 @@ const gutter = "px-10 max-sm:px-6";
 
 <PageHero
   id="aboutus-hero"
-  bgText="Since 1999"
-  eyebrow="Brazilian Hair Studio · Est. 1999"
+  bgText={lang === "pt" ? "Desde 1999" : lang === "es" ? "Desde 1999" : "Since 1999"}
+  eyebrow={lang === "en" ? "Brazilian Hair Studio · Est. 1999" : "Brazilian Hair Studio · Desde 1999"}
   heading={t("aboutus.heading")}
   subtitle={t("aboutus.subtitle")}
 />

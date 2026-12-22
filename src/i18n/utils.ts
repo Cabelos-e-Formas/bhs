@@ -36,7 +36,7 @@ export function localized<T extends Record<string, unknown>>(data: T, field: str
  * no trailing slash (except the root).
  */
 function normalize(path: string) {
-  path = path.replace(/\.html$/, '').replace(/\/index$/, '/');
+  path = path.replace(/\.html$/, '').replace(/\/index$/, '/').replace(/\/appointment$/, '/book');
   return path.length > 1 ? path.replace(/\/+$/, '') : path;
 }
 

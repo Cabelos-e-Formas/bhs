@@ -13,10 +13,10 @@ const item = (en: string, pt: string, es: string, price: number | null): Service
 export const servicePricing: Record<'hair' | 'events' | 'nails', ServiceGroup[]> = {
   hair: [
     {
-      id: 'highlights', title: name('Highlights & Balayage', 'Mechas e Balayage', 'Mechas y Balayage'),
+      id: 'highlights', title: name('Highlights & Balayage', 'Luzes e Balayage', 'Mechas y Balayage'),
       items: [
-        item('Full Highlights', 'Mechas completas', 'Mechas completas', 295),
-        item('Face-Framing Highlights', 'Mechas no contorno do rosto', 'Mechas alrededor del rostro', 180),
+        item('Full Highlights', 'Luzes completas', 'Mechas completas', 295),
+        item('Face-Framing Highlights', 'Luzes no contorno do rosto', 'Mechas alrededor del rostro', 180),
         item('Balayage', 'Balayage', 'Balayage', null),
         item('Color Correction', 'Correção de cor', 'Corrección de color', null),
       ],
@@ -36,7 +36,7 @@ export const servicePricing: Record<'hair' | 'events' | 'nails', ServiceGroup[]>
       items: [
         item('Root Touch-Up', 'Retoque de raiz', 'Retoque de raíz', 65),
         item('All-Over Color', 'Coloração total', 'Coloración completa', 80),
-        item('Hair Toner', 'Tonalização', 'Matización', 80),
+        item('Hair Toner', 'Tonalizante', 'Matización', 80),
         item('Hair Gloss', 'Banho de brilho', 'Baño de brillo', 65),
         item('Personal Color Analysis', 'Análise de coloração pessoal', 'Análisis de color personal', 60),
       ],
@@ -88,7 +88,7 @@ export const servicePricing: Record<'hair' | 'events' | 'nails', ServiceGroup[]>
         item('Half-Up Hairstyle', 'Penteado semipreso', 'Peinado semirrecogido', 65),
         item('Special Event Hairstyle', 'Penteado para eventos', 'Peinado para eventos', 120),
         item('Professional Makeup', 'Maquiagem profissional', 'Maquillaje profesional', 90),
-        item('Bridal Hairstyle', 'Penteado de noiva', 'Peinado de novia', 250),
+        item('Bridal Hairstyle', 'Cabelo de noiva', 'Peinado de novia', 250),
         item('Bridal Beauty Package', 'Pacote de beleza para noivas', 'Paquete de belleza para novias', null),
       ],
     },

@@ -6,5 +6,11 @@
 /sp/home           /es              301
 /sp/about          /es/about        301
 /sp/services       /es/services     301
-/sp/appointment    /es/appointment  301
+/sp/appointment    /es/book  301
 /sp/linktree       /es/linktree     301
+
+# Legacy booking URLs
+/appointment       /book            301
+/pt/appointment    /pt/book         301
+/es/appointment    /es/book         301
+/sp/book           /es/book         301

@@ -17,7 +17,10 @@ const reviews = (await getCollection("clients"))
 
 const stars = "★★★★★";
 // Google review count, fetched at build time (src/lib/stats.ts)
-const reviewCount = new Intl.NumberFormat(langTags[lang]).format((await getGoogleReviews()).count);
+const google = await getGoogleReviews();
+const reviewCount = new Intl.NumberFormat(langTags[lang]).format(google.count);
+const rating = new Intl.NumberFormat(langTags[lang], { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(google.rating ?? 5);
+const reviewSummary = t("numbers.reviewSummary", { count: reviewCount, rating });
 const arrowClass =
   "w-14 h-14 rounded-full border border-beige-500/40 text-beige-500 flex items-center justify-center hover:bg-beige-500 hover:text-accent-dark transition-colors duration-300 disabled:opacity-30 disabled:pointer-events-none";
 ---
@@ -35,11 +38,10 @@ const arrowClass =
         target="_blank"
         rel="noopener noreferrer"
         class="group flex items-baseline gap-3 text-beige-500"
-        aria-label={`${reviewCount}+ ${t("numbers.reviews")}. ${t("clients.reviewsLink")}`}
+        aria-label={`${reviewSummary}. ${t("clients.reviewsLink")}`}
       >
-        <span class="font-serif italic text-7xl max-sm:text-5xl leading-none">{reviewCount}+</span>
-        <span class="flex flex-col gap-1 text-xs uppercase tracking-widest text-beige-500/70 max-w-36">
-          {t("numbers.reviews")}
+        <span class="flex flex-col gap-2 text-base text-beige-500">
+          {reviewSummary}
           <span class="normal-case tracking-normal text-sm font-serif italic text-beige-500 underline underline-offset-4 decoration-beige-500/40 group-hover:decoration-beige-500">{t("clients.reviewsLink")}</span>
         </span>
       </a>

@@ -5,17 +5,18 @@ import Button from "./ui/Button.astro";
 import { getLangFromUrl, useTranslations, localePath, switchLangPath, langTags, langs } from "../i18n/utils";
 import { languages } from "../i18n/ui";
 
+const { notFound = false } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
 // Each language is named in itself (English · Português · Español) so people find their own
-const langLinks = langs.map((code) => ({ code, label: languages[code], href: switchLangPath(Astro.url, code) }));
+const langLinks = langs.map((code) => ({ code, label: languages[code], href: notFound ? localePath(code, "/") : switchLangPath(Astro.url, code) }));
 
 const navLinks = [
   { href: localePath(lang, "/"), label: t("nav.home") },
   { href: localePath(lang, "/about"), label: t("nav.about") },
   { href: localePath(lang, "/services"), label: t("nav.services") },
-  { href: localePath(lang, "/appointment"), label: t("nav.book") },
+  { href: localePath(lang, "/book"), label: t("nav.book") },
 ];
 ---
 
@@ -30,7 +31,7 @@ const navLinks = [
   </a>
 
   <div class="ml-auto flex items-center gap-4">
-    <Button href={localePath(lang, "/appointment")} variant="dark" size="sm" class="max-sm:hidden">
+    <Button href={localePath(lang, "/book")} variant="dark" size="sm" class="max-sm:hidden">
       {t("nav.book")}
     </Button>
 
