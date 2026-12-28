@@ -48,8 +48,9 @@ const linktreeLinks = defineCollection({
     order: z.string(),
     ...localized("label"),
     url: z.string(),
-    icon: z.enum(["calendar", "whatsapp", "google", "website", "instagram", "facebook"]),
+    icon: z.enum(["calendar", "whatsapp", "google", "website", "instagram", "facebook", "shopping"]),
     subtitle: z.string().default(""),
+    disclosure: z.object({ en: z.string(), pt: z.string(), es: z.string() }).optional(),
     highlight: z.boolean().default(false),
   }),
 });
