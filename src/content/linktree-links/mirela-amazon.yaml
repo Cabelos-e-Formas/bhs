@@ -1,0 +1,12 @@
+id: mirela-amazon
+order: '02.5'
+label_en: "Shop Mirela's Amazon Favorites"
+label_pt: "Favoritos da Mirela na Amazon"
+label_es: "Favoritos de Mirela en Amazon"
+url: "https://www.amazon.com/shop/truquesdabele"
+icon: shopping
+highlight: false
+disclosure:
+  en: "Affiliate link. As an Amazon Associate I earn from qualifying purchases."
+  pt: "Link de afiliado. Como associada da Amazon, recebo comissões por compras qualificadas."
+  es: "Enlace de afiliado. Como afiliada de Amazon, gano comisiones por compras que califican."
